@@ -1,0 +1,25 @@
+{
+  "url": "https://hyunjungra.com",
+  "name": "Hyun Jung Ra",
+  "logo": "HYUN JUNG RA",
+  "email": "hyunjungra@gmail.com",
+  "navEmailLabel": "Hyunjungra@gmail.com",
+  "title": "Hyun Jung Ra — Motion Designer & Illustrator in New York",
+  "description": "Portfolio of Hyun Jung Ra, a New York-based Senior Motion Designer and Illustrator creating motion graphics, commercials, title sequences and scalable creative systems.",
+  "ogImage": "images/willow/thumb.jpg",
+  "headline": "Hello, I’m a Motion Designer and Illustrator based in New York.",
+  "about": {
+    "title": "About — Hyun Jung Ra",
+    "description": "Hyun Jung Ra is a New York-based Senior Motion Designer and Illustrator transforming complex ideas into meaningful visual narratives.",
+    "image": "images/about/about.jpg",
+    "imageAlt": "Hyun Jung Ra standing at the rim of the Grand Canyon",
+    "heading": "Motion Designer with a Narrative-Driven Approach",
+    "paragraphs": [
+      "Hello, I’m Hyun. I am a New York-based Senior Motion Designer and Illustrator dedicated to transforming complex ideas into meaningful visual narratives.",
+      "To me, design is more than aesthetics—it is a purposeful expression of imagination. With a deep passion for storytelling, I collaborate with design studios, startups, publishers, and mission-driven NGOs to create impactful motion graphics, commercials, and digital content. My work is consistently driven by the conviction that every frame should carry intent, clarity, and purpose.",
+      "Throughout my career, I have successfully led design projects across diverse industries including tech, health, travel, and entertainment. By bridging technical precision with artistic intuition, I build long-standing relationships with my clients, helping them achieve their communication goals through scalable creative systems.",
+      "Beyond the screen, I find constant inspiration in nature, film, and emerging technology. Whether I’m deconstructing title sequences or exploring the intersection of nature and design, I am always seeking the next challenge.",
+      "I am always open to discussing new creative opportunities. Let’s create something impactful together."
+    ]
+  }
+}

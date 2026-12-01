@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# temp files from tools/optimize_media.py
+*.tmp.mp4
+
+# original source material never belongs in the site repo
+# (originals live outside this folder in Portfolio-Source/)
+*.png
+!favicon.png
+*.mov
+*.psd
+*.ai
+*.zip
+*.rtf
+answers.md
+References/

@@ -1,0 +1,165 @@
+[
+  {
+    "slug": "hyundaiusa",
+    "title": "Hyundai USA",
+    "subtitle": "Motion Design & Scalable Creative System",
+    "description": ["Automotive digital campaigns demand consistency at speed — across brands, markets, and dozens of formats. At Constellation Software Inc., I built and documented <strong>scalable motion and still creative systems</strong> supporting Tier 1 campaigns for Hyundai, Honda, and Subaru — as well as Tier 3 executions across 15+ dealerships. Leveraging these automated template systems, I produced a comprehensive asset suite across Meta, YouTube, CTV, Google PMAX, and display banners, significantly reducing production turnaround while enforcing brand and legal compliance at scale."],
+    "role": "Building Scalable Motion and Still System, Motion & Graphic Design, Video Editing, Animation",
+    "blocks": [
+      {"type": "vimeo", "id": "1204668935", "title": "Hyundai USA - Scalable Motion Design System - IE and CLU"},
+      {"type": "vimeo", "id": "1204669441", "title": "Hyundai USA - Meta (Paid Social Media Advertisement)", "ratio": 50}
+    ]
+  },
+  {
+    "slug": "contentautomation",
+    "title": "Content Automation",
+    "subtitle": "Motion Design",
+    "description": ["This promotional video was created to showcase a specialized content automation system for the automotive industry, developed at Constellation Software Inc. This scalable and compliance-ready platform is designed to streamline creative workflows. The video highlights how this modular approach empowers dealers to launch personalized, high-impact campaigns while maintaining strict industry standards."],
+    "role": "Style Frame Design, Animation",
+    "vimeo": {"id": "1204655347", "title": "Content Automation"}
+  },
+  {
+    "slug": "hbo",
+    "title": "HBO YearEnder Transition",
+    "subtitle": "Motion Design",
+    "description": ["This project involved visual research and style frame design for HBO’s Year-End transition concepts. Two distinct visual approaches were developed to create seamless scene transitions, translating conceptual ideas into cinematic light and geometry."],
+    "role": "Visual Research, Style Frame Design",
+    "blocks": [
+      {"type": "gallery", "dir": "a", "heading": "Selected Concept A: Crystalline Light Splinters", "alt": "Concept A, Crystalline Light Splinters, style frame"},
+      {"type": "gallery", "dir": "b", "heading": "Concept B: Light Sculpture", "alt": "Concept B, Light Sculpture, style frame"}
+    ]
+  },
+  {
+    "slug": "planofcity",
+    "title": "Plan of the City",
+    "cardTitle": "Plan of The City",
+    "subtitle": "Music Video",
+    "description": ["Plan of the City is the music video for composer Judd Greenstein and NOW ensemble, an indie-classical chamber ensemble. The film is about the architecture of New York City blasting off into outer space and resettling on Mars. The film's visuals are an animated collage combining live-action footage, animated elements, illustrations, and treated photographs. Artist and Creative Director, <a class=\"text-link\" href=\"https://joshuafrankel.net/\" target=\"_blank\" rel=\"noopener\">Joshua Frankel</a>"],
+    "role": "Style Frame Design, Texture & Color Retouching for Images",
+    "blocks": [
+      {"type": "link-image", "src": "play.jpg", "href": "https://vimeo.com/23282730", "alt": "Plan of the City — watch the music video on Vimeo"},
+      {"type": "image", "src": "01.jpg", "alt": "New York City architecture resettled on Mars"},
+      {"type": "image", "src": "02.jpg", "alt": "Shanghai skyline collage on a red Martian plain"},
+      {"type": "gallery", "dir": "grid", "alt": "Collage style frame of New York City architecture"}
+    ]
+  },
+  {
+    "slug": "hiff",
+    "title": "Hampton International Film Festival",
+    "subtitle": "Motion Design",
+    "description": ["This project focuses on a brand promotional video designed for the Hamptons International Film Festival. By combining kinetic typography with layering of graphic elements and analog film motifs, I’ve captured the dynamic energy of the festival while ensuring both clarity of information and visual immersion."],
+    "role": "Art Direction, Style Frame Design, Animation",
+    "vimeo": {"id": "85967133", "title": "Hampton International Film Festival"},
+    "columns": 3
+  },
+  {
+    "slug": "connectedcars",
+    "title": "Connected Cars",
+    "subtitle": "Motion Design",
+    "description": ["The motion graphic was created to introduce the connected car concept for The MEME Design. Developed with narrative-driven storyboards, the video illustrates how people interact with AI in a car, focusing on clear and engaging visual storytelling."],
+    "role": "Style Frame Design, Animation",
+    "vimeo": {"id": "1210285630", "title": "Connected Car"}
+  },
+  {
+    "slug": "hjticket",
+    "title": "Hampton Jitney’s e-Ticket",
+    "cardTitle": "Hampton Jitney e-Ticket",
+    "subtitle": "Motion & Graphic Design",
+    "description": ["Designed to promote the launch of Hampton Jitney’s e-ticket service, this video focuses on simplifying the online purchasing process. The work highlights the seamless integration of the digital system into the customer journey, covering the full production process from storyboarding and character design to style frames and animation."],
+    "role": "Storyboarding, Style Frame Design, Character Design, Animation",
+    "vimeo": {"id": "447662849", "title": "Hampton Jitney e-Ticket"}
+  },
+  {
+    "slug": "IMG",
+    "title": "Restoring the Journey",
+    "cardTitle": "IMG: Restoring the Journey",
+    "subtitle": "Motion Design",
+    "description": ["Created for the International Motorcoach Group (IMG), this campaign aims to boost nationwide bus ridership in the post-pandemic era. The video showcases the rigorous safety standards and clean-air initiatives implemented by the motorcoach industry, proving that traveling by bus is safer than ever. Designed as a unified marketing tool, this video was used by every member company within the IMG network to welcome passengers back and ensure a worry-free travel experience."],
+    "role": "Style Frame Design, Character Design, Animation",
+    "vimeo": {"id": "447672088", "title": "IMG Air Clean"}
+  },
+  {
+    "slug": "willow",
+    "title": "Nibble with Willow",
+    "subtitle": "Motion Design & Children’s Book Illustration",
+    "description": [
+      "The 'Nibble with Willow' animated series was developed for FamilyCook Productions to transform their evidence-based nutrition program into an engaging digital experience. Designed for early childhood education, the series utilizes seasonal storytelling—spanning Spring, Fall, and Winter—to help children build healthy eating habits and emotional resilience through the joy of discovery.",
+      "The work involved a complete visual translation of the program, including the character design of Willow the bunny and the creation of vibrant, season-specific environments such as gardens, forests, and harvests. By handling the full production from narrative storyboarding to final animation, the project ensures that complex health concepts are delivered through a playful, rhythmic visual language that resonates with both children and parents."
+    ],
+    "role": "Art Direction, Character & Graphic Element Design, Style Frame Design, Illustration, & Animation",
+    "blocks": [
+      {"type": "vimeo", "id": "1210687068", "title": "Nibble with Willow - Willow's Spring Adventure"},
+      {
+        "type": "feature",
+        "src": "book/cover.jpg",
+        "alt": "Book cover of Willow’s Garden Party",
+        "heading": "Willow’s Garden Party (Nibble with Willow Book Series)",
+        "paragraphs": [
+          "<em>Willow's Garden Party</em> is a charming children's eBook designed to captivate young readers (ages 3–8) while inspiring a deep love for nature and healthy eating. The story follows Willow, an adorable bunny, and her wise friend Carey the Cardinal, as they discover the ecological magic of the \"Three Sisters\" (corn, squash, and beans) and how they grow in perfect harmony. From creating the original illustrations and layout to crafting the visual narrative, this design project focuses on bringing the themes of teamwork, friendship, and biodiversity to life through engaging, child-friendly aesthetics that make the book perfect for classrooms and bedtime reading.",
+          "As the designer, my goal was to blend heartwarming storytelling with vibrant, thoughtful visual elements that enhance the educational journey. The design carefully balances playful imagery with a structured layout, ensuring that the core message of community and nature's harmony resonates with both children and educators. Additionally, the book features a simple, beautifully formatted recipe section, providing a complete, interactive experience that extends beyond the final page. The finalized digital publication is currently live and available for purchase on Amazon.",
+          "<strong>Project:</strong> 45-Page Pay-to-View Digital Book<br><strong>Platform:</strong> Available on <a class=\"text-link\" href=\"https://www.amazon.com/dp/B0DPBNJV5G\" target=\"_blank\" rel=\"noopener\">Amazon</a>"
+        ]
+      },
+      {"type": "gallery", "dir": "pages", "alt": "Willow’s Garden Party book page spread"}
+    ]
+  },
+  {
+    "slug": "fit_rocnation",
+    "title": "FIT x Roc Nation: Hip-hop Fashion Competition",
+    "cardTitle": "FIT x Roc Nation",
+    "subtitle": "Motion Design",
+    "description": ["Roc Nation and FIT came together in 2026 to give five fashion design students the shot of a lifetime — and I was brought on as Creative and Video Director to tell that story. Leading a team of filmmakers, I guided the piece from concept through post - developing a visual approach that blended both brands' identities into a single, cohesive narrative built on motion graphics and cinematic footage."],
+    "role": "Style Frame Design & Animation",
+    "blocks": [
+      {"type": "vimeo", "id": "1204274278", "title": "FIT x Roc Nation"},
+      {"type": "videos", "alt": "FIT x Roc Nation motion graphics short clip"},
+      {"type": "text", "html": "<strong>Credits:</strong><br>Director, Creative Director &amp; Editor: Will C. Mun<br>Producer: Alex Joseph<br>DP: Michael Manata<br>Gaffer: Michael Serna Ruiz<br>Cam Op: Adrian Bayona<br>Sound Recordist: Gabrielle Caberto<br>Grip: Eric Anchundia<br>Graphic Artists: Hyun Jung Ra &amp; Joshua Ristovski<br>Lead Animation: Hyun Jung Ra<br>Visual Research: Will C. Mun &amp; Hyun Jung Ra<br>PAs: Jesse Taylor and Kevin Hill<br>Shot on Sony FX3<br>Made in Illustrator, After Effects &amp; Premiere Pro"}
+    ]
+  },
+  {
+    "slug": "dramamine",
+    "title": "Dramamine",
+    "subtitle": "Motion Design",
+    "description": ["This motion graphic series of six commercials for Dramamine presents the brand as the trusted solution for motion sickness through travel-themed storytelling. By utilizing simple characters and graphic elements to develop relatable travel stories, the work illustrates how travelers can focus on their journey without discomfort. The production covered the entire process from style frame design to final animation, ensuring all visual elements remained strictly consistent with the brand’s established guidelines."],
+    "role": "Style Frame Design, Character Design, & Animation",
+    "blocks": [
+      {"type": "vimeo", "id": "1204282085", "title": "Dramamine - We're Ready When You Are"},
+      {"type": "text", "html": "<strong>Concept</strong>: Wherever the motion goes, we're already there. &nbsp;<strong>Story</strong>: Families embrace the summer wherever motion lives—road trips, roller coasters, flights, and banana boats— with Dramamine along for every ride."},
+      {
+        "type": "series",
+        "heading": "Commercial Series",
+        "items": [
+          {"video": "01.mp4", "vimeo": "https://vimeo.com/86441600", "alt": "Dramamine puppet theater commercial clip", "html": "<strong>Concept</strong>: Every ride, without the ride's worst part. &nbsp;<strong>Story</strong>: A handcrafted puppet theater sets the scene for a family's journey—plane, train, car, or boat—casting each vehicle as a motion sickness symptom. Dramamine clears the stage so the trip goes on."},
+          {"video": "04.mp4", "vimeo": "https://vimeo.com/148653593", "alt": "Dramamine amusement park commercial clip", "html": "<strong>Concept</strong>: Relief that doesn't put the trip to sleep. &nbsp;<strong>Story</strong>: At an amusement park, motion sickness and drowsy meds threaten to ruin the fun. But when Dad fishes out Non-Drowsy Naturals, the symptom balloons pop, putting the family right back on the rides."},
+          {"video": "05.mp4", "vimeo": "https://vimeo.com/447688612", "alt": "Dramamine road trip montage commercial clip", "html": "<strong>Concept</strong>: One sign on every road: no motion sickness ahead. &nbsp;<strong>Story</strong>: A fast-paced montage shows diverse families hitting the road, with every journey protected by Dramamine’s Original Formula."},
+          {"video": "02.mp4", "vimeo": "https://vimeo.com/148653761", "alt": "Dramamine traveling family commercial clip", "html": "<strong>Concept</strong>: From trip-dreading Dad to adventure-ready. &nbsp;<strong>Story</strong>: A traveling family faces a dilemma: Dad gets motion sickness on every ride, and regular meds knock him out. Non-Drowsy Naturals with natural ginger saves the day, keeping everyone alert and awake for the vacation."},
+          {"video": "03.mp4", "vimeo": "https://vimeo.com/111784879", "alt": "Dramamine for Kids commercial clip", "html": "<strong>Concept</strong>: Kid-sized relief for grown-up-sized journeys. &nbsp;<strong>Story</strong>: During family rides by car, boat, train, or plane, the kids feel queasy as symptom clouds gather. Dramamine for Kids Chewables sweeps the clouds away, bringing them smiling to the beach."}
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "aamc",
+    "title": "Anne Arundel Medical Center",
+    "subtitle": "Motion Design",
+    "description": ["The video for Anne Arundel Medical Center was developed to distill complex medical information into intuitive visuals, guiding patients through cancer treatments and surgical preparation. Based on narrative scripts, the project involved developing storyboards that successfully expanded the project scope, while ensuring all style frames and animations strictly adhered to the institutional brand guidelines."],
+    "role": "Storyboarding, Style Frame Design (Visualizing the narrative script), & Animation",
+    "blocks": [
+      {"type": "vimeo", "id": "301900812", "title": "Anne Arundel Medical Center"},
+      {"type": "gallery", "dir": "a", "heading": "Selected Style Frame Design A", "alt": "Style Frame Design A"},
+      {"type": "gallery", "dir": "b", "heading": "Style Frame Design B", "alt": "Style Frame Design B"},
+      {"type": "gallery", "dir": "c", "heading": "Style Frame Design C", "alt": "Style Frame Design C"}
+    ]
+  },
+  {
+    "slug": "beoljubu",
+    "title": "Beoljubu",
+    "subtitle": "Motion Design - Title Sequence",
+    "description": [
+      "<em>Beoljubu-jeon</em> (The Tale of the Turtle and the Hare) is a classic Korean satirical fable from the late Joseon Dynasty that uses anthropomorphic animals to allegorize human society. In this traditional tale, a clever rabbit is lured to the underwater Dragon Palace by a loyal turtle seeking its liver to cure the ailing Dragon King. Upon discovering the danger, the rabbit narrowly escapes by wittily claiming it left its liver back on land.",
+      "This motion graphics piece is a title sequence for <em>Beoljubu-jeon</em>. The core visual concept captures \"a turtle’s journey to find a rabbit, and a rabbit’s effort to escape.\" Utilizing the letters of the title \"Beoljubu,\" the design integrates a forest background where the turtle relentlessly pursues the rabbit, bringing the classic chase to life through dynamic and engaging animation."
+    ],
+    "role": "Art Direction, Style Frame Design, Letter Design, Lead Animation",
+    "vimeo": {"id": "60517780", "title": "Beoljubu"}
+  }
+]
